@@ -60,3 +60,4 @@ public class QuickPress {
         }
     }
 }
+//課題により追加
